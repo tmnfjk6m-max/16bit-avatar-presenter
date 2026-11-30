@@ -94,3 +94,13 @@ deploy.sh  一鍵安裝
 - 只適用**像素/卡通臉**；寫實人臉請走 Wav2Lip 一類模型。
 - 音色與文案的版權、平台規則，由使用者自負；本專案不含任何 TTS 憑證。
 - 授權 MIT，歡迎 PR 補更多形象的定標值。
+
+## 改進建議 / Feedback
+
+此倉長期開放改進窗口，舉凡錯漏、功能、用法與文件之議，皆樂於收受：
+
+- **開 Issue**：[使用「改進建議」範本](https://github.com/tmnfjk6m-max/16bit-avatar-presenter/issues/new?template=improvement.yml)
+- **來信**：tmnfjk6m@icloud.com（飛書帳號統一信箱）
+- **全部專案總覽**：https://tmnfjk6m-max.github.io/project-feedback/
+
+Suggestions and bug reports are welcome via GitHub Issues or email (tmnfjk6m@icloud.com).
