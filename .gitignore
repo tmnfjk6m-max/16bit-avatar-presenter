@@ -1,0 +1,5 @@
+.venv/
+assets/_silence.wav
+assets/_selftest.mp4
+__pycache__/
+*.pyc
